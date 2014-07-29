@@ -117,9 +117,22 @@ will translate to this in your theme:
 Marv gives you some default folders that we think make sense, but there’s no specific structure required.
 
 
-## Functions and Includes
+## Functions
 
-Marv simply copies source/functions/functions.php as-is into final_theme/functions.php.
+Marv copies source/functions/functions.php as-is into final_theme/functions.php and the other files from source/functions/ are copied into final_theme/functions/.
+
+To clarify with an example:
+
+	source/functions/functions.php
+	source/functions/theme_functions.php
+
+becomes
+
+	final_theme/functions.php
+	final_theme/functions/theme_functions.php
+
+
+## Includes
 
 If you have any libraries you want to include with your project, you can put them into source/includes/ and they will be copied over directly into final_theme/includes/.
 
