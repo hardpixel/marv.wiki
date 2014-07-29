@@ -117,7 +117,7 @@ will translate to this in your theme:
 Marv gives you some default folders that we think make sense, but there’s no specific structure required.
 
 
-### Functions and Includes
+## Functions and Includes
 
 Marv simply copies source/functions/functions.php as-is into final_theme/functions.php.
 
@@ -136,7 +136,7 @@ becomes
 	final_theme/includes/javascripts/external.js
 
 
-### Extras
+## Extras
 
 Marv simply copies the contents of source/extras as-is into final_theme/.
 
