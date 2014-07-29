@@ -54,7 +54,8 @@ For example, with these files:
 
 Including other files is as easy as
 
-	(in source/assets/javascripts/theme.js)
+(in source/assets/javascripts/theme.js)
+
 	//= require 'slider'
 	//= require 'tags'
 
@@ -94,7 +95,8 @@ would translate to the following:
 	final_theme/images/photo.jpg
 	final_theme/images/animals/wild/lion.jpg
 	final_theme/images/food/hamburger.png
-	// screenshot goes in the root
+	
+        // screenshot goes in the root
 	final_theme/screenshot.png
 
 
@@ -124,12 +126,12 @@ Marv copies source/functions/functions.php as-is into final_theme/functions.php 
 To clarify with an example:
 
 	source/functions/functions.php
-	source/functions/theme_functions.php
+	source/functions/theme_library.php
 
 becomes
 
 	final_theme/functions.php
-	final_theme/functions/theme_functions.php
+	final_theme/functions/theme_library.php
 
 
 ## Includes
@@ -138,13 +140,13 @@ If you have any libraries you want to include with your project, you can put the
 
 To clarify with an example:
 
-	source/includes/struts/options.php
+	source/includes/options.php
 	source/includes/theme_library.php
 	source/includes/javascripts/external.js
 
 becomes
 
-	final_theme/includes/struts/options.php
+	final_theme/includes/options.php
 	final_theme/includes/theme_library.php
 	final_theme/includes/javascripts/external.js
 
@@ -157,12 +159,12 @@ If you have any extras you want to include with your project, you can put them i
 
 To clarify with an example:
 
-	source/extras/struts/options.php
-	source/extras/theme_extras.php
+	source/extras/options.php
+	source/extras/theme_library.php
 	source/extras/javascripts/external.js
 
 becomes
 
-	final_theme/struts/options.php
-	final_theme/theme_extras.php
+	final_theme/options.php
+	final_theme/theme_library.php
 	final_theme/javascripts/external.js
