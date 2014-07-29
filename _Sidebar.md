@@ -1,6 +1,17 @@
 ## Contents
 
 * [Overview](https://github.com/hardpixel/marv/wiki/)
+    * [Quick Start](https://github.com/hardpixel/marv/wiki#quick-start)
 * [Marv Commands](https://github.com/hardpixel/marv/wiki/Marv-Commands)
+    * [Create](https://github.com/hardpixel/marv/wiki/Marv-Commands#create)
+    * [Link](https://github.com/hardpixel/marv/wiki/Marv-Commands#link)
+    * [Watch](https://github.com/hardpixel/marv/wiki/Marv-Commands#watch)
+    * [Build](https://github.com/hardpixel/marv/wiki/Marv-Commands#build)
+    * [Package](https://github.com/hardpixel/marv/wiki/Marv-Commands#package)
 * [How Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works)
+    * [Assets](https://github.com/hardpixel/marv/wiki/Marv-Commands#assets)
+    * [Templates](https://github.com/hardpixel/marv/wiki/Marv-Commands#templates)
+    * [Functions](https://github.com/hardpixel/marv/wiki/Marv-Commands#functions)
+    * [Includes](https://github.com/hardpixel/marv/wiki/Marv-Commands#includes)
+    * [Extras](https://github.com/hardpixel/marv/wiki/Marv-Commands#extras)
 * [Configuring Marv](https://github.com/hardpixel/marv/wiki/Configuring-Marv)
