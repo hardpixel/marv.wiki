@@ -71,7 +71,7 @@ This is processed the same way as theme.js, but is output to
 
 	your_theme/javascripts/admin.js
 
-Read more about CoffeeScript and Sprockets.
+Read more about [CoffeeScript](http://coffeescript.org/) and [Sprockets](https://github.com/sstephenson/sprockets).
 
 
 ### Images
