@@ -28,7 +28,7 @@ Control line comments and output style
 
 **require**
 
-You can also include additional Compass frameworks by requiring them:
+You can also include additional Sass frameworks by requiring them:
 
     require 'bourbon'
     require 'neat'
