@@ -5,14 +5,14 @@ When you run marv watch, marv build, or marv package the underlying process is t
 The source directory is made up of 4 sections: Assets, Templates, Functions, and Includes.
 
 
-# Assets
+## Assets
 
 Assets are your JavaScript, CSS, and image files. You may use CoffeeScript, Sass, LESS, and Sprockets. If you want to stick with plain CSS and JavaScript, you can do that as well.
 
 Assets fall into 3 categories: Stylesheets, JavaScript, and Images.
 
 
-## Stylesheets
+### Stylesheets
 
 Stylesheets in Marv use Sass or LESS, languages that make stylesheet development quicker and easier. By default, Marv generates source/assets/stylesheets/style.css.scss.
 
@@ -42,7 +42,7 @@ Simply edit your source/assets/stylesheets/style.css.scss file to include these 
 
 style.css.scss will be processed and the result output to final_theme/style.css.
 
-## JavaScript
+### JavaScript
 
 JavaScript in Marv harnesses the power of CoffeeScript and Sprockets. The master JavaScript file for your project is source/assets/javascripts/theme.js. In theme.js, you can include any other JavaScript or CoffeeScript files you'll need in your final theme.
 
@@ -74,7 +74,7 @@ This is processed the same way as theme.js, but is output to
 Read more about CoffeeScript and Sprockets.
 
 
-## Images
+### Images
 
 Images in Marv are are kept in source/assets/images/
 
@@ -98,7 +98,7 @@ would translate to the following:
 	final_theme/screenshot.png
 
 
-# Templates
+## Templates
 
 The templates directory is simply a way to organize your template files. In a normal theme, all templates would go in the root directory. With Marv, you can organize your templates however you prefer, and they’ll be moved to the root when the theme is built.
 
@@ -117,7 +117,7 @@ will translate to this in your theme:
 Marv gives you some default folders that we think make sense, but there’s no specific structure required.
 
 
-## Functions and Includes
+### Functions and Includes
 
 Marv simply copies source/functions/functions.php as-is into final_theme/functions.php.
 
@@ -136,7 +136,7 @@ becomes
 	final_theme/includes/javascripts/external.js
 
 
-## Extras
+### Extras
 
 Marv simply copies the contents of source/extras as-is into final_theme/.
 
