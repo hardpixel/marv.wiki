@@ -14,15 +14,15 @@ Assets fall into 3 categories: Stylesheets, JavaScript, and Images.
 
 ### Stylesheets
 
-Stylesheets in Marv use Sass or LESS, languages that make stylesheet development quicker and easier. By default, Marv generates source/assets/stylesheets/style.css.scss.
+Stylesheets in Marv use Sass or LESS, languages that make stylesheet development quicker and easier. By default, Marv generates source/assets/stylesheets/style.scss.
 
-Marv supports both the Sass (.sass) and SCSS (.scss) syntax - just change the extension to style.css.sass if you prefer Sass syntax.
+Marv supports both the Sass (.sass) and SCSS (.scss) syntax - just change the extension to style.sass if you prefer Sass syntax.
 
-Or, if you prefer LESS to Sass, just name your stylesheet file style.css.less, and the LESS processor will take over.
+Or, if you prefer LESS to Sass, just name your stylesheet file style.less, and the LESS processor will take over.
 
 In addition, Marv supports Compass and Blueprint mixins for Sass.
 
-By default, the only stylesheet included with your theme is the main stylesheet (style.css), which is located at source/assets/stylesheets/style.css.scss.
+By default, the only stylesheet included with your theme is the main stylesheet (style.css), which is located at source/assets/stylesheets/style.scss.
 
 Sass supports importing of partial stylesheets. Marv allows as many partials you want for breaking up your CSS into an organized structure.
 
@@ -30,9 +30,9 @@ For example, assume the following files exist:
 
 	source/assets/stylesheets/_pages.scss
 	source/assets/stylesheets/_reset.scss
-	source/assets/stylesheets/style.css.scss
+	source/assets/stylesheets/style.scss
 
-Simply edit your source/assets/stylesheets/style.css.scss file to include these partials:
+Simply edit your source/assets/stylesheets/style.scss file to include these partials:
 
 	@import "reset";
 	@import "pages";
@@ -40,7 +40,7 @@ Simply edit your source/assets/stylesheets/style.css.scss file to include these 
 	body { color: #333; }
 	…
 
-style.css.scss will be processed and the result output to final_theme/style.css.
+style.scss will be processed and the result output to final_theme/style.css.
 
 ### JavaScript
 
