@@ -95,7 +95,6 @@ would translate to the following:
 	final_theme/images/photo.jpg
 	final_theme/images/animals/wild/lion.jpg
 	final_theme/images/food/hamburger.png
-	
         // screenshot goes in the root
 	final_theme/screenshot.png
 
