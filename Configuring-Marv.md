@@ -17,14 +17,11 @@ Set to true to minify Javascript files with Marv (optional)
 
     config[:compress_js] = true
 
-**compass**
+**compress_css**
 
-Control line comments and output style
+Set to true to minify Stylesheets files with Marv (optional)
 
-    Compass.configuration do |compass|
-	    compass.line_comments = false
-	    compass.output_style = :expanded
-    end
+    config[:compress_css] = true
 
 **require**
 
