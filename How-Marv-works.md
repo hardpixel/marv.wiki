@@ -77,7 +77,7 @@ Read more about [CoffeeScript](http://coffeescript.org/) and [Sprockets](https:/
 
 ### Images
 
-Images in Marv are are kept in source/assets/images/
+Images in Marv are kept in source/assets/images/
 
 Everything in the images folder will be copied unchanged to final_theme/images/
 
