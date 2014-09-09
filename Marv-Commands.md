@@ -7,7 +7,7 @@ Marv comes with a handful of commands that help make theme development easy.
 
 Creates the your_theme directory if it doesn't exist, and sets up a new Marv project in that directory.
 
-A new Marv project contains directories for your assets, templates, functions, includes and extras. Marv also generates a few standard WordPress templates and adds some example Sass / CSS.
+A new Marv project contains directories for your assets, templates, functions and includes. Marv also generates a few standard WordPress templates and adds some example Sass / CSS.
 
 See [how Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works) for a detailed explanation of how a Marv project is structured.
 
@@ -17,7 +17,7 @@ See [how Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works) for 
 
 Can be run from any directory.
 
-Creates a new Marv server in your home folder under ./marv/server/your_server_name. It requires your MySQL username, password and host to create a new database for the Wordpress installation. Also it downloads the latest  Wordpress version.
+Creates a new Marv server in your home folder under ./marv/server/your_server_name. It requires your MySQL username, password and host to create a new database for the Wordpress installation. Also it downloads the latest  Wordpress version and installs it into the above directory.
 
 	$ marv server your_server_name
 
