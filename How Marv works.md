@@ -173,7 +173,7 @@ becomes
 	final_theme/javascripts/external.js
     final_theme/my_folder
 
-## Global Plugins & Themes
+## Global Plugins - Themes
 
 Plugins are linked in plugins folder
 
