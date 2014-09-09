@@ -2,23 +2,29 @@ Marv was designed to make developing WordPress themes just a little bit easier. 
 
 ## Quick Start
 
-System Dependencies: build-essential, mysql-server, mysql-client, libmysqlclient-dev
+Install system dependencies:
+
+    $ apt-get install build-essential mysql-server mysql-client libmysqlclient-dev
 
 Install Marv (requires [Ruby](http://www.ruby-lang.org/) and [RubyGems](http://rubygems.org/))
 
     $ gem install marv
 
-Create your new theme project:
+Create your new project:
 
-    $ marv create your_theme
+    $ marv create your_project_name
 
 Change to your project directory:
 
-    $ cd your_theme
+    $ cd your_project
 
-Link to your WordPress theme folder:
+Link to your WordPress installation themes folder:
 
-    $ marv link /wordpress/wp-content/themes/your_theme
+    $ marv link --path /var/www/wordpress --folder themes
+
+Link to your WordPress installation plugins folder:
+
+    $ marv link --path /var/www/wordpress --folder plugins
 
 Watch for changes and start developing!
 
