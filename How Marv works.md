@@ -164,11 +164,11 @@ To clarify with an example:
 	source/options.php
 	source/theme_library.php
 	source/javascripts/external.js
-        source/my_folder
+    source/my_folder
 
 becomes
 
 	final_theme/options.php
 	final_theme/theme_library.php
 	final_theme/javascripts/external.js
-        final_theme/my_folder
+    final_theme/my_folder
