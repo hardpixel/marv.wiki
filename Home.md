@@ -1,4 +1,4 @@
-Marv was designed to make developing WordPress themes just a little bit easier. It supports tools such as Sass, LESS, CoffeeScript and Sprockets, and helps you organize your theme the way you want to - instead of the flat structure required by WordPress.
+Marv was designed to make developing WordPress themes and plugins just a little bit easier. It supports tools such as Sass, LESS, CoffeeScript and Sprockets, and helps you organize your project the way you want to - instead of the flat structure required by WordPress.
 
 ## Quick Start
 
