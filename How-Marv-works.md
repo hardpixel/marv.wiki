@@ -77,6 +77,13 @@ This is processed the same way as theme.js, but is output to
 
 Read more about [CoffeeScript](http://coffeescript.org/) and [Sprockets](https://github.com/sstephenson/sprockets).
 
+### Additional Assets
+
+Additional assets in Marv are implemented very easily, just by editing the 'config.rb' file in the source directory of your project's folder. By removing the hashtag(#) from this line, 
+
+    # config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
+
+you can import for example 'custom.css' in the stylesheets folder and 'include.js' in both includes and javascripts folders. You can add as many directories you'd like.
 
 ### Images
 
