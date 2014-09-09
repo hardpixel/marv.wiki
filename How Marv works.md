@@ -4,6 +4,9 @@ When you run marv watch, marv build, or marv package the underlying process is t
 
 The source directory is made up of 4 sections: Assets, Templates, Functions and Includes.
 
+## Server
+
+Marv server creates a directory in you home folder under './marv/servers'. Inside that directory is stored every new server that is created with the 'marv server your_theme_name -c' command, which carries a new Wordpress installation without the use of the apache server of your system(if any). Despite that it requires the use of a MySQL database.
 
 ## Assets
 
