@@ -4,6 +4,7 @@
     * [Quick Start](https://github.com/hardpixel/marv/wiki#quick-start)
 * [Marv Commands](https://github.com/hardpixel/marv/wiki/Marv-Commands)
     * [Create](https://github.com/hardpixel/marv/wiki/Marv-Commands#create)
+    * [Server](https://github.com/hardpixel/marv/wiki/Marv-Commands#server)
     * [Link](https://github.com/hardpixel/marv/wiki/Marv-Commands#link)
     * [Watch](https://github.com/hardpixel/marv/wiki/Marv-Commands#watch)
     * [Build](https://github.com/hardpixel/marv/wiki/Marv-Commands#build)
