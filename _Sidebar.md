@@ -16,5 +16,5 @@
     * [Functions](https://github.com/hardpixel/marv/wiki/How-Marv-works#functions)
     * [Includes](https://github.com/hardpixel/marv/wiki/How-Marv-works#includes)
     * [Extras](https://github.com/hardpixel/marv/wiki/How-Marv-works#extras)
-    * [Global Plugins & Themes](https://github.com/hardpixel/marv/wiki/How-Marv-works#Global-Plugins&Themes)
+    * [Global Plugins & Themes](https://github.com/hardpixel/marv/wiki/How-Marv-works#global-plugins-themes)
 * [Configuring Marv](https://github.com/hardpixel/marv/wiki/Configuring-Marv)
