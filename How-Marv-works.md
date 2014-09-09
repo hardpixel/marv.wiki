@@ -2,7 +2,7 @@ Running marv create generates a skeleton project for developing your theme. All 
 
 When you run marv watch, marv build, or marv package the underlying process is the same - Marv compiles the source directory into a working theme. As we explain how Marv works, we’ll be referring to the final_theme directory, which represents the "compiled" theme.
 
-The source directory is made up of 5 sections: Assets, Templates, Functions and Includes.
+The source directory is made up of 4 sections: Assets, Templates, Functions and Includes.
 
 
 ## Assets
