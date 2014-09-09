@@ -157,16 +157,18 @@ becomes
 
 Marv simply copies the contents of source/extras as-is into final_theme/.
 
-If you have any extras you want to include with your project, you can put them into source/extras/ and they will be copied over directly into final_theme/.
+If you have any extras or folders you want to include with your project, you can put them into source and they will be copied over directly into final_theme/.
 
 To clarify with an example:
 
-	source/extras/options.php
-	source/extras/theme_library.php
-	source/extras/javascripts/external.js
+	source/options.php
+	source/theme_library.php
+	source/javascripts/external.js
+        source/my_folder
 
 becomes
 
 	final_theme/options.php
 	final_theme/theme_library.php
 	final_theme/javascripts/external.js
+        final_theme/my_folder
