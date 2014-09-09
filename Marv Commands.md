@@ -3,7 +3,7 @@ Marv comes with a handful of commands that help make theme development easy.
 
 ## Create
 
-	$ marv create your_theme
+	$ marv create your_theme_name
 
 Creates the your_theme directory if it doesn't exist, and sets up a new Marv project in that directory.
 
@@ -41,14 +41,17 @@ Removes all Marv servers
 
 ## Link
 
-	$ marv link your_server_name -f your_theme
+	$ marv link your_server_name -f your_theme_name
 
 Must be run from within a Marv project.
 
-Creates a symbolic link from ./marv/servers/your_server_name/wp-content/themes/your_theme to the hidden Marv build directory (.watch/build). After running marv link, any changes you make while running marv watch will be reflected in your WordPress installation.
+Creates a symbolic link from ./marv/servers/your_server_name/wp-content/themes/your_theme_name to the hidden Marv build directory (.watch/build). After running marv link, any changes you make while running marv watch will be reflected in your WordPress installation.
 
-Marv link is just a convenient way to run ln -s .watch/build ./marv/servers/your_server_name/wp-content/themes/your_theme
+Marv link is just a convenient way to run ln -s .watch/build ./marv/servers/your_server_name/wp-content/themes/your_theme_name
 
+	$ marv link your_theme_name -g -f themes
+
+Creates a global symbolic link from ./marv/servers/all_servers/wp-content/themes/your_theme_name to the hidden Marv build directory (.watch/build).
 
 ## Watch
 
@@ -80,4 +83,4 @@ Marv build is useful if you want to review Marv's output before releasing your t
 
 Must be run from within a Marv project.
 
-Compiles the theme and zips it to package/your_theme.zip. To name the zip file, run marv package your_name and the theme will be compiled to package/your_name.zip.
+Compiles the theme and zips it to package/your_theme_name.zip. To name the zip file, run marv package your_name and the theme will be compiled to package/your_name_name.zip.
