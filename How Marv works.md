@@ -4,9 +4,6 @@ When you run marv watch, marv build, or marv package the underlying process is t
 
 The source directory is made up of 4 sections: Assets, Templates, Functions and Includes.
 
-## Server
-
-Marv server creates a directory in you home folder under './marv/servers'. Inside that directory is stored every new server that is created with the 'marv server your_theme_name -c' command, which carries a new Wordpress installation without the use of the apache server of your system(if any). Despite that it requires the use of a MySQL database.
 
 ## Assets
 
@@ -23,9 +20,7 @@ Marv supports both the Sass (.sass) and SCSS (.scss) syntax - just change the ex
 
 Or, if you prefer LESS to Sass, just name your stylesheet file style.less, and the LESS processor will take over.
 
-In addition, Marv supports Compass and Blueprint mixins for Sass.
-
-By default, the only stylesheet included with your theme is the main stylesheet (style.css), which is located at source/assets/stylesheets/style.scss.
+By default, the only stylesheet included with your theme is the main stylesheet `style.css`, which is located at `source/assets/stylesheets/style.scss`.
 
 Sass supports importing of partial stylesheets. Marv allows as many partials you want for breaking up your CSS into an organized structure.
 
@@ -43,11 +38,11 @@ Simply edit your source/assets/stylesheets/style.scss file to include these part
 	body { color: #333; }
 	…
 
-style.scss will be processed and the result output to final_theme/style.css.
+style.scss will be processed and the result output to `final_project/style.css`.
 
 ### JavaScript
 
-JavaScript in Marv harnesses the power of CoffeeScript and Sprockets. The master JavaScript file for your project is source/assets/javascripts/theme.js. In theme.js, you can include any other JavaScript or CoffeeScript files you'll need in your final theme.
+JavaScript in Marv harnesses the power of CoffeeScript and Sprockets. The master JavaScript file for your project is `source/assets/javascripts/theme.js` for themes. In theme.js, you can include any other JavaScript or CoffeeScript files you'll need in your final theme.
 
 For example, with these files:
 
@@ -65,7 +60,7 @@ Including other files is as easy as
 	$('#more .javascript .here').show();
 	...
 
-theme.js will be processed and output to your_theme/javascripts/theme.js
+theme.js will be processed and output to `your_theme/javascripts/theme.js`
 
 Marv also processes an admin JavaScript file, for scripts to be used only in the WordPress admin.
 
@@ -79,19 +74,19 @@ Read more about [CoffeeScript](http://coffeescript.org/) and [Sprockets](https:/
 
 ### Additional Assets
 
-Additional assets in Marv are implemented very easily, just by editing the 'config.rb' file in the source directory of your project's folder. By removing the hashtag(#) from this line, 
+Additional assets in Marv are implemented very easily, just by editing the `config.rb` file in the source directory of your project folder. By removing the hashtag(#) from this line, 
 
-    # config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
+	# config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
 
-you can import for example 'custom.css' in the stylesheets folder and 'include.js' in both includes and javascripts folders. You can add as many directories you'd like.
+you can compile for example `custom.js` in the root folder, `custom.css` in the stylesheets folder and `includes.js` in the includes/javascripts folder. You can add as many directories you like.
 
 ### Images
 
-Images in Marv are kept in source/assets/images/
+Images in Marv are kept in `source/assets/images/`
 
-Everything in the images folder will be copied unchanged to final_theme/images/
+Everything in the images folder will be copied unchanged to `final_project/images/`
 
-The only exception to this rule is your screenshot file - named screenshot.png, screenshot.jpg, screenshot.jpeg, or screenshot.gif. This file will be copied directly to the root of your theme.
+The only exception to this rule is your screenshot file - named screenshot.png, screenshot.jpg, screenshot.jpeg, or screenshot.gif. This file will be copied directly to the root of your project.
 
 To clarify with an example - the following images folder setup:
 
@@ -105,7 +100,7 @@ would translate to the following:
 	final_theme/images/photo.jpg
 	final_theme/images/animals/wild/lion.jpg
 	final_theme/images/food/hamburger.png
-        // screenshot goes in the root
+	// screenshot goes in the root
 	final_theme/screenshot.png
 
 
@@ -162,30 +157,33 @@ becomes
 
 ## Extras
 
-Marv simply copies the contents of source/extras as-is into final_theme/.
 
-If you have any extras or folders you want to include with your project, you can put them into source and they will be copied over directly into final_theme/.
+If you have extra folders you want to include with your project, you can put them into source folder and they will be copied over directly into final_theme/.
 
 To clarify with an example:
 
-	source/options.php
-	source/theme_library.php
-	source/javascripts/external.js
-    source/my_folder
+	source/my_folder
+	source/my_other_folder
 
 becomes
 
-	final_theme/options.php
-	final_theme/theme_library.php
-	final_theme/javascripts/external.js
-    final_theme/my_folder
+	final_theme/my_folder
+	final_theme/my_other_folder
 
-## Global Plugins - Themes
+
+## Server
+
+Marv server creates a directory in you home folder under `/home/user/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server your_server_name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
+
+
+## Global Projects
+
+When you make a project global using marv link, it will be available on all servers created with Marv. 
 
 Plugins are linked in plugins folder
 
-    ./marv/servers/server_name/wp-content/plugins
+	/home/user/.marv/plugins
 
 Themes are linked in themes folder
 
-    ./marv/servers/server_name/wp-content/themes
+	/home/user/.marv/themes
