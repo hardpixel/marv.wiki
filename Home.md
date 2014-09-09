@@ -2,9 +2,9 @@ Marv was designed to make developing WordPress themes just a little bit easier. 
 
 ## Quick Start
 
-Install Marv (requires [Ruby](http://www.ruby-lang.org/) and [RubyGems](http://rubygems.org/))
-
 System Dependencies: build-essential, mysql-server, mysql-client, libmysqlclient-dev
+
+Install Marv (requires [Ruby](http://www.ruby-lang.org/) and [RubyGems](http://rubygems.org/))
 
     $ gem install marv
 
