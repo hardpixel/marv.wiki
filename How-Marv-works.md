@@ -172,3 +172,13 @@ becomes
 	final_theme/theme_library.php
 	final_theme/javascripts/external.js
     final_theme/my_folder
+
+## Global Plugins & Themes
+
+Plugins are linked in plugins folder
+
+    ./marv/servers/server_name/wp-content/plugins
+
+Themes are linked in themes folder
+
+    ./marv/servers/server_name/wp-content/themes
