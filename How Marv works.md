@@ -1,6 +1,6 @@
 Running marv create generates a skeleton project for developing your project. All of your development work takes place in the source directory of that project.
 
-When you run `marv watch`, `marv build`, or `marv package` the underlying process is the same - Marv compiles the source directory into a working project. As we explain in how Marv works, we’ll be referring to the `final_project` directory, which represents the "compiled" project.
+When you run `marv watch`, `marv build`, or `marv package` the underlying process is the same - Marv compiles the source directory into a working project. As we explain how Marv works, we’ll be referring to the `final_project` directory, which represents the "compiled" project.
 
 The source directory is made up of 4 sections: Assets, Templates, Functions and Includes.
 
