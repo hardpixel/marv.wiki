@@ -1,6 +1,6 @@
-Running marv create generates a skeleton project for developing your theme. All of your development work takes place in the source directory of that project.
+Running marv create generates a skeleton project for developing your project. All of your development work takes place in the source directory of that project.
 
-When you run marv watch, marv build, or marv package the underlying process is the same - Marv compiles the source directory into a working theme. As we explain how Marv works, we’ll be referring to the final_theme directory, which represents the "compiled" theme.
+When you run `marv watch`, `marv build`, or `marv package` the underlying process is the same - Marv compiles the source directory into a working project. As we explain in how Marv works, we’ll be referring to the `final_project` directory, which represents the "compiled" project.
 
 The source directory is made up of 4 sections: Assets, Templates, Functions and Includes.
 
@@ -20,7 +20,7 @@ Marv supports both the Sass (.sass) and SCSS (.scss) syntax - just change the ex
 
 Or, if you prefer LESS to Sass, just name your stylesheet file style.less, and the LESS processor will take over.
 
-By default, the only stylesheet included with your theme is the main stylesheet `style.css`, which is located at `source/assets/stylesheets/style.scss`.
+By default, the only stylesheet included with your theme is the main stylesheet style.css, which is located at source/assets/stylesheets/style.scss.
 
 Sass supports importing of partial stylesheets. Marv allows as many partials you want for breaking up your CSS into an organized structure.
 
@@ -74,7 +74,7 @@ Read more about [CoffeeScript](http://coffeescript.org/) and [Sprockets](https:/
 
 ### Additional Assets
 
-Additional assets in Marv are implemented very easily, just by editing the `config.rb` file in the source directory of your project folder. By removing the hashtag(#) from this line, 
+Additional assets in Marv are implemented very easily, just by editing the `config.rb` file in the source directory of your project folder. By removing the hashtag(#) from this line,
 
 	# config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
 
@@ -97,11 +97,11 @@ To clarify with an example - the following images folder setup:
 
 would translate to the following:
 
-	final_theme/images/photo.jpg
-	final_theme/images/animals/wild/lion.jpg
-	final_theme/images/food/hamburger.png
+	final_project/images/photo.jpg
+	final_project/images/animals/wild/lion.jpg
+	final_project/images/food/hamburger.png
 	// screenshot goes in the root
-	final_theme/screenshot.png
+	final_project/screenshot.png
 
 
 ## Templates
@@ -116,16 +116,16 @@ For example, the following set up:
 
 will translate to this in your theme:
 
-	final_theme/index.php
-	final_theme/my_template.php
-	final_theme/really_deep.php
+	final_project/index.php
+	final_project/my_template.php
+	final_project/really_deep.php
 
 Marv gives you some default folders that we think make sense, but there’s no specific structure required.
 
 
 ## Functions
 
-Marv copies source/functions/functions.php as-is into final_theme/functions.php and the other files from source/functions/ are copied into final_theme/functions/.
+Marv copies source/functions/functions.php as-is into final_project/functions.php and the other files from source/functions/ are copied into final_project/functions/.
 
 To clarify with an example:
 
@@ -134,13 +134,13 @@ To clarify with an example:
 
 becomes
 
-	final_theme/functions.php
-	final_theme/functions/theme_library.php
+	final_project/functions.php
+	final_project/functions/theme_library.php
 
 
 ## Includes
 
-If you have any libraries you want to include with your project, you can put them into source/includes/ and they will be copied over directly into final_theme/includes/.
+If you have any libraries you want to include with your project, you can put them into source/includes/ and they will be copied over directly into final_project/includes/.
 
 To clarify with an example:
 
@@ -150,15 +150,15 @@ To clarify with an example:
 
 becomes
 
-	final_theme/includes/options.php
-	final_theme/includes/theme_library.php
-	final_theme/includes/javascripts/external.js
+	final_project/includes/options.php
+	final_project/includes/theme_library.php
+	final_project/includes/javascripts/external.js
 
 
 ## Extras
 
 
-If you have extra folders you want to include with your project, you can put them into source folder and they will be copied over directly into final_theme/.
+If you have extra folders you want to include with your project, you can put them into source folder and they will be copied over directly into final_project/.
 
 To clarify with an example:
 
@@ -167,8 +167,8 @@ To clarify with an example:
 
 becomes
 
-	final_theme/my_folder
-	final_theme/my_other_folder
+	final_project/my_folder
+	final_project/my_other_folder
 
 
 ## Server
@@ -178,7 +178,7 @@ Marv server creates a directory in you home folder under `/home/user/.marv/serve
 
 ## Global Projects
 
-When you make a project global using marv link, it will be available on all servers created with Marv. 
+When you make a project global using marv link, it will be available on all servers created with Marv.
 
 Plugins are linked in plugins folder
 

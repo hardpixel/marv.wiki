@@ -28,13 +28,13 @@ Creates a symbolic link from `/home/user/.marv/your_server/wp-content/themes/you
 
 To make a theme available for all your servers created with Marv
 
-	$ marv link --global --folder themes
+	$ marv link --folder themes
 
 Creates a global symbolic link from `/home/user/.marv/themes/your_theme` to the hidden Marv build directory `.watch/build`.
 
 To link a theme in a local Wordpress installation
 
-	$ marv link --path /var/www/wordpress --folder themes
+	$ marv link /var/www/wordpress --folder themes
 
 Creates a symbolic link from `/var/www/wordpress/wp-content/themes/your_theme` to the hidden Marv build directory `.watch/build`. After running marv link, any changes you make while running marv watch will be reflected in your WordPress installation.
 
@@ -48,13 +48,13 @@ Creates a symbolic link from `/home/user/.marv/your_server/wp-content/plugins/yo
 
 To make a plugin available for all your servers created with Marv
 
-	$ marv link --global --folder plugins
+	$ marv link --folder plugins
 
 Creates a global symbolic link from `/home/user/.marv/plugins/your_plugin` to the hidden Marv build directory `.watch/build`.
 
 To link a plugin in a local Wordpress installation
 
-	$ marv link --path /var/www/wordpress --folder plugins
+	$ marv link /var/www/wordpress --folder plugins
 
 Creates a symbolic link from `/var/www/wordpress/wp-content/plugins/your_plugin` to the hidden Marv build directory `.watch/build`. After running marv link, any changes you make while running marv watch will be reflected in your WordPress installation.
 
@@ -91,7 +91,7 @@ Marv build is useful if you want to review Marv's output before releasing your p
 
 **Must be run from within a Marv project**
 
-Compiles your project and zips it to `package/your_project_name.zip`. To name the zip file, run 
+Compiles your project and zips it to `package/your_project_name.zip`. To name the zip file, run
 
 	$ marv package your_package_name
 
@@ -104,7 +104,7 @@ and the project will be compiled to `package/your_package_name.zip`.
 
 Creates a new Marv server in `/home/user/.marv/servers/your_server`. It requires your MySQL username, password, host and port in order to create a new database for the Wordpress installation.
 
-You can use the commands below to control the servers created with Marv. 
+You can use the commands below to control the servers created with Marv.
 
 	$ marv server your_server --start
 
@@ -121,7 +121,3 @@ Restarts your running Marv server.
 	$ marv server your_server --remove
 
 Removes your Marv server files and database.
-
-	$ marv server --remove --all
-
-Removes all Marv servers files and databases.
