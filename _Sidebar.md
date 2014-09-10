@@ -16,5 +16,4 @@
     * [Includes](https://github.com/hardpixel/marv/wiki/How-Marv-works#includes)
     * [Extras](https://github.com/hardpixel/marv/wiki/How-Marv-works#extras)
     * [Server](https://github.com/hardpixel/marv/wiki/How-Marv-works#server)
-    * [Global Projects](https://github.com/hardpixel/marv/wiki/How-Marv-works#global-projects)
 * [Configuring Marv](https://github.com/hardpixel/marv/wiki/Configuring-Marv)
