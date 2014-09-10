@@ -19,14 +19,18 @@ See [how Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works) for 
 
 **Must be run from within a Marv project**
 
-It creates a symbolic link for your project in a [Marv Server](http://github.com/hardpixel/marv/wiki/Marv-Commands#server). Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory `~/.marv/servers/server-name/wp-content/themes`.
+It creates a symbolic link for your project in a [Marv Server](http://github.com/hardpixel/marv/wiki/Marv-Commands#server). Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory
+
+`~/.marv/servers/server-name/wp-content/themes`.
 
 If you already have WordPress installed in a local directory, you can use the installation path to link your project.
 
 	$ marv link /var/www/wordpress --folder themes
 	$ marv link /var/www/wordpress --folder plugins
 
-It creates a symbolic link for your project in a local WordPress installation. Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory `/var/www/wordpress/wp-content/themes`.
+It creates a symbolic link for your project in a local WordPress installation. Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory
+
+`/var/www/wordpress/wp-content/themes`.
 
 If you have created many Marv servers and you want your project to be available on all of them, you can create a link to the Marv global themes or plugins directory.
 
