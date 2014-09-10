@@ -30,8 +30,8 @@ It creates a symbolic link for your project in a local WordPress installation. D
 
 If you have created many Marv servers and you want your project to be available on all of them, you can create a link to the Marv global themes or plugins directory.
 
-	$ marv link --global --folder themes
-	$ marv link --global --folder plugins
+	$ marv link --folder themes
+	$ marv link --folder plugins
 
 It creates a symbolic link for your project in the Marv global directory. Depending on `--folder`, the symbolic link will be created in the themes or plugins directory `~/.marv/themes`.
 
