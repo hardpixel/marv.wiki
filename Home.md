@@ -1,4 +1,4 @@
-Marv was designed to make developing WordPress themes and plugins just a little bit easier. It supports tools such as Sass, LESS, CoffeeScript and Sprockets, and helps you organize your project the way you want to - instead of the flat structure required by WordPress.
+Marv was designed to make developing WordPress themes and plugins just a little bit easier. It supports tools such as Sass, LESS, CoffeeScript and Sprockets, and helps you organize your project the way you want.
 
 ## Quick Start
 
@@ -12,19 +12,30 @@ Install Marv (requires [Ruby](http://www.ruby-lang.org/) and [RubyGems](http://r
 
 Create your new project:
 
-    $ marv create your_project_name
+    $ marv create project-name
 
 Change to your project directory:
 
-    $ cd your_project
+    $ cd project-name
 
-Link to your WordPress installation themes folder:
+Create a Marv development server:
 
-    $ marv link --path /var/www/wordpress --folder themes
+    $ marv server server-name
 
-Link to your WordPress installation plugins folder:
+Link your project to the Marv server:
 
-    $ marv link --path /var/www/wordpress --folder plugins
+    $ marv link server-name --folder themes
+    $ marv link server-name --folder plugins
+
+Link to an existing WordPress installation:
+
+    $ marv link /var/www/wordpress --folder themes
+    $ marv link /var/www/wordpress --folder plugins
+
+Make your project available to all servers (global):
+
+    $ marv link --folder themes
+    $ marv link --folder plugins
 
 Watch for changes and start developing!
 
