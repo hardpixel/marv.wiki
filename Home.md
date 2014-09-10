@@ -34,8 +34,8 @@ Link to an existing WordPress installation:
 
 Make your project available to all servers (global):
 
-    $ marv link --global --folder themes
-    $ marv link --global --folder plugins
+    $ marv link --folder themes
+    $ marv link --folder plugins
 
 Watch for changes and start developing!
 
