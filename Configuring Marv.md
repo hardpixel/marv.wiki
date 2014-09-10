@@ -30,7 +30,7 @@ Set to true to minify Stylesheets files with Marv (optional)
 
 Uncomment the line below to compile assets in custom directories with Marv (optional)
 
-    config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
+    # config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
 
 
 **require**
