@@ -32,7 +32,7 @@ Simply edit your `source/assets/stylesheets/style.scss` file to include these pa
 	body { color: #333; }
 	…
 
-style.scss will be processed and the result output to `final-project/style.css`.
+style.scss will be processed and the result outputs to `final-project/style.css`.
 
 
 ### JavaScript
@@ -63,7 +63,7 @@ Marv also processes an admin JavaScript file, for scripts to be used only in the
 
 	source/assets/javascripts/admin.js
 
-This is processed the same way as theme.js, but is output to
+This is processed the same way as theme.js, but outputs to
 
 	final-project/javascripts/admin.js
 
@@ -78,7 +78,7 @@ Uncomment the following line to enable the compilation of additional assets.
 
 	# config[:additional_assets] = [['custom.js'], ['stylesheets', 'custom.css'], ['includes', 'javascripts', 'includes.js']]
 
-Using the option above, you can compile for example `custom.js` in the root folder, `custom.css` in the stylesheets folder and `includes.js` in the `includes/javascripts` folder. You can add as many directories you like.
+Using the option above, you can compile for example `custom.js` in the root folder, `custom.css` in the stylesheets folder and `includes.js` in the `includes/javascripts` folder. You can add as many directories as you like.
 
 
 ### Images
@@ -176,7 +176,7 @@ becomes
 
 ## Server
 
-Marv server creates a directory in you home folder under `~/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server server-name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
+Marv server creates a directory in your home folder under `~/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server server-name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
 
 
 ## Global Projects
