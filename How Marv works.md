@@ -173,7 +173,7 @@ becomes
 
 ## Server
 
-Marv server creates a directory in you home folder under `/home/user/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server your_server_name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
+Marv server creates a directory in you home folder under `~/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server your_server_name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
 
 
 ## Global Projects
@@ -182,8 +182,8 @@ When you make a project global using marv link, it will be available on all serv
 
 Plugins are linked in plugins folder
 
-	/home/user/.marv/plugins
+	~/.marv/plugins
 
 Themes are linked in themes folder
 
-	/home/user/.marv/themes
+	~/.marv/themes
