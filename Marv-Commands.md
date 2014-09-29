@@ -14,26 +14,23 @@ See [how Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works) for 
 
 ## Link
 
-	$ marv link server-name --folder themes
-	$ marv link server-name --folder plugins
+	$ marv link server-name
 
 **Must be run from within a Marv project**
 
-It creates a symbolic link for your project in a [Marv Server](http://github.com/hardpixel/marv/wiki/Marv-Commands#server). Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory `~/.marv/servers/server-name/wp-content/themes`.
+It creates a symbolic link for your project in a [Marv Server](http://github.com/hardpixel/marv/wiki/Marv-Commands#server). Depending on the answer to which folder to create the link, the symbolic link will be created in the themes or plugins WordPress directory `~/.marv/servers/server-name/wp-content/themes`.
 
 If you already have WordPress installed in a local directory, you can use the installation path to link your project.
 
-	$ marv link /var/www/wordpress --folder themes
-	$ marv link /var/www/wordpress --folder plugins
+	$ marv link /var/www/wordpress
 
-It creates a symbolic link for your project in a local WordPress installation. Depending on `--folder`, the symbolic link will be created in the themes or plugins WordPress directory `/var/www/wordpress/wp-content/themes`.
+It creates a symbolic link for your project in a local WordPress installation. Depending on the answer to which folder to create the link, the symbolic link will be created in the themes or plugins WordPress directory `/var/www/wordpress/wp-content/themes`.
 
 If you have created many Marv servers and you want your project to be available on all of them, you can create a link to the Marv global themes or plugins directory.
 
-	$ marv link --folder themes
-	$ marv link --folder plugins
+	$ marv link
 
-It creates a symbolic link for your project in the Marv global directory. Depending on `--folder`, the symbolic link will be created in the themes or plugins directory `~/.marv/themes`.
+It creates a symbolic link for your project in the Marv global directory. Depending on the answer to which folder to create the link, the symbolic link will be created in the themes or plugins directory `~/.marv/themes`.
 
 
 ## Watch
@@ -77,28 +74,28 @@ and the project will be compiled to `package/package-name.zip`.
 
 ## Server
 
-	$ marv server server-name
+	$ marv server create server-name
 
 Creates a new Marv development server in `~/.marv/servers/server-name`. It requires your MySQL username, password, host and port in order to create a new database for the Wordpress installation. Also you can choose which WordPress version to install, defaults to the latest.
 
-	$ marv server --list
+	$ marv server list
 
 Returns a list with all the available Marv servers.
 
 You can use the commands below to control the servers created with Marv.
 
-	$ marv server server-name --start
+	$ marv server start server-name
 
 Starts your Marv server and provides a link to open in your browser.
 
-	$ marv server server-name --stop
+	$ marv server stop server-name
 
 Stops your running Marv server.
 
-	$ marv server server-name --restart
+	$ marv server restart server-name
 
 Restarts your running Marv server.
 
-	$ marv server server-name --remove
+	$ marv server remove server-name
 
 Removes your Marv server files and database.

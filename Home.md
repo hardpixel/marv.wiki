@@ -20,22 +20,19 @@ Change to your project directory:
 
 Create a Marv development server:
 
-    $ marv server server-name
+    $ marv server create server-name
 
 Link your project to the Marv server:
 
-    $ marv link server-name --folder themes
-    $ marv link server-name --folder plugins
+    $ marv link server-name
 
 Link to an existing WordPress installation:
 
-    $ marv link /var/www/wordpress --folder themes
-    $ marv link /var/www/wordpress --folder plugins
+    $ marv link /var/www/wordpress
 
 Make your project available to all servers (global):
 
-    $ marv link --folder themes
-    $ marv link --folder plugins
+    $ marv link
 
 Watch for changes and start developing!
 

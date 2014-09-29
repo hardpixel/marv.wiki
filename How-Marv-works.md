@@ -176,7 +176,7 @@ becomes
 
 ## Server
 
-Marv server creates a directory in your home folder under `~/.marv/servers`. Inside that directory is stored every new server that is created with the `marv server server-name` command, which carries a new Wordpress installation without the use of the Apache2 server of your system (if any). Despite that it requires the use of a MySQL database.
+Marv server creates a directory in your home folder under `~/.marv/servers`. Inside that directory is stored every new server created with the command `marv server create server-name`, which carries a new Wordpress installation with the use of the built in PHP server and a MySQL database.
 
 
 ## Global Projects
