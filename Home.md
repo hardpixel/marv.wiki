@@ -26,6 +26,14 @@ Link your project to the Marv server:
 
     $ marv link server-name
 
+Build your theme into specified directory
+
+	$ marv build DIRECTORY
+
+Compile and zip your marv project to FILENAME.zip
+
+	$ marv package FILENAME
+
 Link to an existing WordPress installation:
 
     $ marv link /var/www/wordpress
@@ -33,6 +41,10 @@ Link to an existing WordPress installation:
 Make your project available to all servers (global):
 
     $ marv link
+
+Configure Marv projects and servers
+	
+	$ marv config
 
 Watch for changes and start developing!
 

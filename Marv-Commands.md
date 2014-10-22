@@ -76,7 +76,7 @@ and the project will be compiled to `package/package-name.zip`.
 
 	$ marv server create server-name
 
-Creates a new Marv development server in `~/.marv/servers/server-name`. It requires your MySQL username, password, host and port in order to create a new database for the Wordpress installation. Also you can choose which WordPress version to install, defaults to the latest.
+Creates a new Marv development server in `~/.marv/servers/server-name`. It requires your MySQL username, password, host and port in order to create a new database for the Wordpress installation. Also you can choose which WordPress version to install, defaults to the latest. The very first time you use this command a global configuration file is created for projects and servers, which is stored in `./marv`
 
 	$ marv server list
 
@@ -99,3 +99,10 @@ Restarts your running Marv server.
 	$ marv server remove server-name
 
 Removes your Marv server files and database.
+
+
+## Config
+	
+	$ marv config
+
+Remakes your global configuration file for marv projects and servers

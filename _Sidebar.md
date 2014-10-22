@@ -9,6 +9,8 @@
     * [Build](https://github.com/hardpixel/marv/wiki/Marv-Commands#build)
     * [Package](https://github.com/hardpixel/marv/wiki/Marv-Commands#package)
     * [Server](https://github.com/hardpixel/marv/wiki/Marv-Commands#server)
+    * [Config](https://github.com/hardpixel/marv/wiki/Marv-Commands#config)
+
 * [How Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works)
     * [Assets](https://github.com/hardpixel/marv/wiki/How-Marv-works#assets)
     * [Templates](https://github.com/hardpixel/marv/wiki/How-Marv-works#templates)
