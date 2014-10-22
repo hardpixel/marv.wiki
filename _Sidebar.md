@@ -11,6 +11,7 @@
     * [Server](https://github.com/hardpixel/marv/wiki/Marv-Commands#server)
     * [Config](https://github.com/hardpixel/marv/wiki/Marv-Commands#config)
 * [How Marv works](https://github.com/hardpixel/marv/wiki/How-Marv-works)
+
     * [Assets](https://github.com/hardpixel/marv/wiki/How-Marv-works#assets)
     * [Templates](https://github.com/hardpixel/marv/wiki/How-Marv-works#templates)
     * [Functions](https://github.com/hardpixel/marv/wiki/How-Marv-works#functions)
