@@ -4,7 +4,7 @@ Marv was designed to make developing WordPress themes and plugins just a little 
 
 Install system dependencies:
 
-    $ apt-get install build-essential mysql-server mysql-client libmysqlclient-dev
+    $ apt-get install build-essential mysql-server mysql-client libmysqlclient-dev php5-cli
 
 Install Marv (requires [Ruby](http://www.ruby-lang.org/) and [RubyGems](http://rubygems.org/))
 
