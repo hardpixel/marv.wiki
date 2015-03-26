@@ -82,6 +82,10 @@ Creates a new Marv development server in `~/.marv/servers/server-name`. It requi
 
 Returns a list with all the available Marv servers.
 
+	$ marv server list running
+
+Returns a list with all the running Marv servers.
+
 You can use the commands below to control the servers created with Marv.
 
 	$ marv server start server-name
@@ -91,6 +95,10 @@ Starts your Marv server and provides a link to open in your browser.
 	$ marv server stop server-name
 
 Stops your running Marv server.
+
+	$ marv server stop all
+
+Stops all running Marv servers.
 
 	$ marv server restart server-name
 
@@ -102,7 +110,7 @@ Removes your Marv server files and database.
 
 
 ## Config
-	
+
 	$ marv config
 
 Remakes your global configuration file for marv projects and servers

@@ -192,5 +192,5 @@ Themes are linked in themes folder
 	~/.marv/themes
 
 Layouts are linked in layouts folder
-	
+
 	~/.marv/layouts
