@@ -7,7 +7,7 @@ The source directory is made up of 4 sections: Assets, Templates, Functions and 
 
 ## Assets
 
-Assets are your JavaScript, CSS, and image files. You may use CoffeeScript, Sass, LESS, and Sprockets. If you want to stick with plain CSS and JavaScript, you can do that as well.
+Assets are your JavaScript, CSS, and image files. You may use CoffeeScript, Sass, LESS. If you want to stick with plain CSS and JavaScript, you can do that as well.
 
 Assets fall into 3 categories: Stylesheets, JavaScript, and Images.
 
@@ -190,7 +190,3 @@ Plugins are linked in plugins folder
 Themes are linked in themes folder
 
 	~/.marv/themes
-
-Layouts are linked in layouts folder
-
-	~/.marv/layouts
